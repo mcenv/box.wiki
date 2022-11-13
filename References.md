@@ -1,2 +1,11 @@
+## Papers
+
 * Huang, X., & Oliveira, B.C. (2021). Distributing intersection and union types with splits and duality (functional pearl). Proceedings of the ACM on Programming Languages, 5, 1 - 24.
 * Brachthäuser, J.I., Schuster, P., Lee, E., & Boruch-Gruszecki, A. (2022). Effects, capabilities, and boxes: from scope-based reasoning to type-based reasoning and back. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
+* Kovács, A. (2022). Staged compilation with two-level type theory. Proceedings of the ACM on Programming Languages, 6, 540 - 569.
+* Marshall, D., Vollmer, M., & Orchard, D.A. (2022). Linearity and Uniqueness: An Entente Cordiale. ESOP.
+
+## Repositories
+
+* [AndrasKovacs/elaboration-zoo](https://github.com/AndrasKovacs/elaboration-zoo)
+* [AndrasKovacs/staged](https://github.com/AndrasKovacs/staged)
