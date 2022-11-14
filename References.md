@@ -5,6 +5,7 @@
 * Kovács, A. (2022). Staged compilation with two-level type theory. Proceedings of the ACM on Programming Languages, 6, 540 - 569.
 * Marshall, D., Vollmer, M., & Orchard, D.A. (2022). Linearity and Uniqueness: An Entente Cordiale. ESOP.
 * Odersky, M., Boruch-Gruszecki, A., Lee, E., Brachthäuser, J.I., & Lhoták, O. (2022). Scoped Capabilities for Polymorphic Effects. ArXiv, abs/2207.03402.
+* Lionel Parreaux. (). The Ultimate Conditional Syntax.
 
 ## Repositories
 
