@@ -1,6 +1,7 @@
 ## Papers
 
 * Jones, R.E., Hosking, A.L., & Moss, J.E. (2011). The Garbage Collection Handbook: The art of automatic memory management. Chapman and Hall / CRC Applied Algorithms and Data Structures Series.
+* Petříček, T., Orchard, D.A., & Mycroft, A. (2013). Coeffects: Unified Static Analysis of Context-Dependence. ICALP.
 * Petříček, T., Orchard, D.A., & Mycroft, A. (2014). Coeffects: a calculus of context-dependent computation. ICFP.
 * Wood, D.A. (2020). Polymorphisation: Improving Rust compilation times through intelligent monomorphisation.
 * Huang, X., & Oliveira, B.C. (2021). Distributing intersection and union types with splits and duality (functional pearl). Proceedings of the ACM on Programming Languages, 5, 1 - 24.
