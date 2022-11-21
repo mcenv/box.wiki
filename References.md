@@ -1,18 +1,18 @@
 ## Papers
 
-* Oliveira, B.C., Moors, A., & Odersky, M. (2010). Type classes as objects and implicits. Proceedings of the ACM international conference on Object oriented programming systems languages and applications.
-* Jones, R.E., Hosking, A.L., & Moss, J.E. (2011). The Garbage Collection Handbook: The art of automatic memory management. Chapman and Hall / CRC Applied Algorithms and Data Structures Series.
-* Petříček, T., Orchard, D.A., & Mycroft, A. (2013). Coeffects: Unified Static Analysis of Context-Dependence. ICALP.
-* Petříček, T., Orchard, D.A., & Mycroft, A. (2014). Coeffects: a calculus of context-dependent computation. ICFP.
-* Wood, D.A. (2020). Polymorphisation: Improving Rust compilation times through intelligent monomorphisation.
-* Huang, X., & Oliveira, B.C. (2021). Distributing intersection and union types with splits and duality (functional pearl). Proceedings of the ACM on Programming Languages, 5, 1 - 24.
-* Dunfield, J., & Krishnaswami, N.R. (2021). Bidirectional Typing. ACM Computing Surveys (CSUR), 54, 1 - 38.
-* Brachthäuser, J.I., Schuster, P., Lee, E., & Boruch-Gruszecki, A. (2022). Effects, capabilities, and boxes: from scope-based reasoning to type-based reasoning and back. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
-* Kovács, A. (2022). Staged compilation with two-level type theory. Proceedings of the ACM on Programming Languages, 6, 540 - 569.
-* Marshall, D., Vollmer, M., & Orchard, D.A. (2022). Linearity and Uniqueness: An Entente Cordiale. ESOP.
-* Odersky, M., Boruch-Gruszecki, A., Lee, E., Brachthäuser, J.I., & Lhoták, O. (2022). Scoped Capabilities for Polymorphic Effects. ArXiv, abs/2207.03402.
-* Rehman, B., Huang, X., Xie, N., & Oliveira, B.C. (2022). Union Types with Disjoint Switches. ECOOP.
-* Lionel Parreaux. (). The Ultimate Conditional Syntax.
+* Oliveira, B.C., Moors, A., & Odersky, M. (2010). **Type classes as objects and implicits**. Proceedings of the ACM international conference on Object oriented programming systems languages and applications.
+* Jones, R.E., Hosking, A.L., & Moss, J.E. (2011). **The Garbage Collection Handbook: The art of automatic memory management**. Chapman and Hall / CRC Applied Algorithms and Data Structures Series.
+* Petříček, T., Orchard, D.A., & Mycroft, A. (2013). **Coeffects: Unified Static Analysis of Context-Dependence**. ICALP.
+* Petříček, T., Orchard, D.A., & Mycroft, A. (2014). **Coeffects: a calculus of context-dependent computation**. ICFP.
+* Wood, D.A. (2020). **Polymorphisation: Improving Rust compilation times through intelligent monomorphisation**.
+* Huang, X., & Oliveira, B.C. (2021). **Distributing intersection and union types with splits and duality (functional pearl)**. Proceedings of the ACM on Programming Languages, 5, 1 - 24.
+* Dunfield, J., & Krishnaswami, N.R. (2021). **Bidirectional Typing**. ACM Computing Surveys (CSUR), 54, 1 - 38.
+* Brachthäuser, J.I., Schuster, P., Lee, E., & Boruch-Gruszecki, A. (2022). **Effects, capabilities, and boxes: from scope-based reasoning to type-based reasoning and back**. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
+* Kovács, A. (2022). **Staged compilation with two-level type theory**. Proceedings of the ACM on Programming Languages, 6, 540 - 569.
+* Marshall, D., Vollmer, M., & Orchard, D.A. (2022). **Linearity and Uniqueness: An Entente Cordiale**. ESOP.
+* Odersky, M., Boruch-Gruszecki, A., Lee, E., Brachthäuser, J.I., & Lhoták, O. (2022). **Scoped Capabilities for Polymorphic Effects**. ArXiv, abs/2207.03402.
+* Rehman, B., Huang, X., Xie, N., & Oliveira, B.C. (2022). **Union Types with Disjoint Switches**. ECOOP.
+* Lionel Parreaux. (). **The Ultimate Conditional Syntax**.
 
 ## Repositories
 
