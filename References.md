@@ -1,6 +1,6 @@
 ## Papers
 
-* Danielsson, N.A., & Norell, U. (2008). Parsing Mixfix Operators. IFL.
+* Danielsson, N.A., & Norell, U. (2008). **Parsing Mixfix Operators**. IFL.
 * Dragos, I., & Odersky, M. (2009). **Compiling generics through user-directed type specialization**. ICOOOLPS@ECOOP.
 * Oliveira, B.C., Moors, A., & Odersky, M. (2010). **Type classes as objects and implicits**. Proceedings of the ACM international conference on Object oriented programming systems languages and applications.
 * Jones, R.E., Hosking, A.L., & Moss, J.E. (2011). **The Garbage Collection Handbook: The art of automatic memory management**. Chapman and Hall / CRC Applied Algorithms and Data Structures Series.
