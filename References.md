@@ -21,3 +21,4 @@
 
 * [AndrasKovacs/elaboration-zoo](https://github.com/AndrasKovacs/elaboration-zoo)
 * [AndrasKovacs/staged](https://github.com/AndrasKovacs/staged)
+* [bytecodealliance/wasmtime](https://github.com/bytecodealliance/wasmtime)
