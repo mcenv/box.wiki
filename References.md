@@ -18,7 +18,7 @@
 * Rehman, B., Huang, X., Xie, N., & Oliveira, B.C. (2022). **Union Types with Disjoint Switches**. ECOOP.
 * Madsen, M. (2022). **The Principles of the Flix Programming Language**. Proceedings of the 2022 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software.
 * Lionel Parreaux. (). **The Ultimate Conditional Syntax**.
-* Jonathan Sterling, Robert Harper. (). **A metalanguage for multi-phase modularity**
+* Jonathan Sterling, Robert Harper. (). **A metalanguage for multi-phase modularity**.
 
 ## Repositories
 
